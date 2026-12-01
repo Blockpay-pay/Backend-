@@ -1,0 +1,71 @@
+BlockPay Project Brief | 2.0
+Overview
+BlockPay is a business payroll and invoicing platform that uses Stellar for stablecoin-based payments.
+Version 1.0 established payroll creation, invoicing, non-custodial wallet payments, and Soroban-powered payroll execution.
+Version 2.0 improves recurring payroll management and invoice reconciliation, helping businesses handle repeated payment obligations and track partial invoice settlements.
+Sprint Goal
+Build recurring payroll scheduling and approval functionality, alongside improved invoice payment tracking and partial payment reconciliation using simulated USDC on Stellar Testnet.
+Core Features
+1. Recurring Payroll Setup
+Create recurring payroll schedules.
+Configure payment frequency.
+Assign employees and payment amounts.
+Define payroll start dates and upcoming payment cycles.
+2. Payroll Batch Management
+Generate payroll batches from configured schedules.
+Review payroll recipients and amounts.
+Track scheduled, pending, approved, and completed batches.
+Maintain payroll execution history.
+3. Soroban Payroll Authorization
+Require authorized business approval before payroll execution.
+Validate recipient and payment information.
+Execute approved payroll batches using simulated USDC.
+Prevent duplicate batch execution.
+4. Invoice Payment Tracking
+View issued invoices and outstanding balances.
+Track pending, partially paid, and fully paid invoices.
+Associate incoming Stellar transactions with invoices.
+Display payment history.
+5. Partial Payment Reconciliation
+Accept multiple payments against one invoice.
+Calculate remaining invoice balances.
+Update invoice status automatically.
+Prevent over-crediting or duplicate transaction reconciliation.
+Key Screens for Design
+Business dashboard
+Recurring payroll setup
+Payroll schedule
+Payroll batch details
+Payroll approval
+Payroll transaction history
+Invoice dashboard
+Invoice payment details
+Partial payment history
+Reconciliation summary
+Technical Requirements
+Extend existing BlockPay payroll and invoicing infrastructure.
+Recurring payroll scheduling backend.
+Soroban payroll authorization and execution.
+Non-custodial Stellar wallet integration.
+Simulated USDC payments on Stellar Testnet.
+Invoice-to-transaction reconciliation.
+Duplicate execution and reconciliation protection.
+Definition of Done
+The MVP is complete when:
+A business can create a recurring payroll schedule.
+Employees and payment amounts can be assigned.
+Payroll batches are generated for scheduled cycles.
+Businesses can review pending payroll batches.
+Authorized users can approve payroll execution.
+Unapproved batches cannot be executed.
+Approved batches can be settled using simulated USDC.
+Duplicate payroll execution is rejected.
+Payroll execution history is available.
+Invoices display accurate payment status.
+Multiple payments can be matched to one invoice.
+Partial payments update outstanding balances.
+Fully settled invoices are marked as paid.
+Duplicate payment reconciliation is rejected.
+Payroll and invoice transactions are verifiable on Stellar Testnet.
+The repository, demo video, and relevant contract addresses are submitted.
+

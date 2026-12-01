@@ -1,0 +1,86 @@
+# ==========================================
+# BlockPay Repository .gitignore
+# ==========================================
+
+# Environment variables & Local Credentials
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Python bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python packaging & distribution
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Django logs & Staticfiles
+*.log
+logs/
+local_settings.py
+staticfiles/
+
+# SQLite databases & persistent volume state
+db.sqlite3
+db.sqlite3-journal
+db.sqlite3-shm
+db.sqlite3-wal
+postgres_data/
+redis_data/
+
+# Frontend (Node, Vite, React)
+node_modules/
+*/node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Rust / Soroban contract build artifacts
+Contracts/target/
+target/
+**/*.rs.bk
+Contracts/test_snapshots/
+Cargo.lock
+
+# Operating System & IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
